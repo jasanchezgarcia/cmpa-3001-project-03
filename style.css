@@ -26,6 +26,7 @@ p {
     text-align: center;
     color: rgb(124, 96, 73);
     font-family: 'Times New Roman', Times, serif;
+    
 }
 
 nav {
@@ -37,7 +38,7 @@ nav {
 }
 
 .collection-grid {
-    margin: 45px;
+    margin: 45px 0;
     display: flex;
     flex-wrap: wrap;
     gap: 25px;
@@ -53,6 +54,9 @@ nav {
     border-radius: 8px;
     font-family: 'Times New Roman', Times, serif;
     transition: 0.3s;
+    max-width: 800px;
+    line-height: 1.5;
+    text-align: center;
 }
 
 .collection-card img {
@@ -70,9 +74,47 @@ nav {
 
 .skills {
     padding: 45px;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+    max-width: 1000px;
+    line-height: 1.8;
+}
+
+hr {
+    height: 2px;
+    background-color: rgb(75, 58, 39);
+    width: 95%;
+    margin: 40px auto;
+}
+
+.about-jazmin {
+    text-align: center;
+    align-items: center;
+    margin: 0  auto;
+    max-width: 800px;
+    line-height: 1.8;
+}
+
+.about-portfolio {
+    text-align: center;
+    align-items: center;
+    margin: auto;
+    max-width: 800px;
+    line-height: 1.8;
+}
+
+.profile-picture {
+    display: block;
+    height: 400px;
+    width: 240px;
+    border-radius: 10px;
 
 }
 
+footer {
+    text-align: center;
+}
 
 @media (width >=480px) {
     .collection-card{
