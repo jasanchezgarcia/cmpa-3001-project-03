@@ -55,6 +55,12 @@ nav {
     transition: 0.3s;
 }
 
+.collection-card img {
+    height: auto;
+    display: block;
+    width: 100%;
+}
+
 .collection-card:hover {
     background-color: rgb(250, 108, 151);
     border: outset;
