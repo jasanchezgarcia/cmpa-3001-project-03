@@ -1,0 +1,64 @@
+body {
+    background-color: rgb(247, 201, 208);
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+    padding: 10px;
+    color: rgb(75, 58, 39);
+    background-color: rgb(253, 137, 172);
+}
+
+h2 {
+    text-align: center;
+    color: rgb(75,58,39);
+    padding: 10px;
+}
+
+h3 {
+    text-align: center;
+    color: rgb(75, 58, 39);
+    padding: 10px;
+}
+
+p {
+    text-align: center;
+    color: rgb(124, 96, 73);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    color: rgb(253, 137, 172);
+    padding: 10px;
+
+}
+
+.collection-grid {
+    margin: 45px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.collection-card {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 300px;
+    padding: 10px;
+    background-color: rgb(253, 137, 172);
+    border: 3px solid rgb(75, 58, 39);
+    font-family: 'Times New Roman', Times, serif;
+    transition: 0.3s;
+}
+
+.collection-card:hover {
+    background-color: rgb(250, 108, 151);
+    border: outset;
+    transition: 0.3s;
+    transform: scale(1.1);
+}
+
+.
