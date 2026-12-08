@@ -12,4 +12,4 @@ The following documents hold infromation regarding Planning, Feedback, Developme
 * [Project Retrospective](docs/retrospective.md)
 
 ## Visit my Website 
-[My Portafolio](https://jasanchezgarcia.github.io/cmpa-3001-project-03/)
+[My Portfolio](https://jasanchezgarcia.github.io/cmpa-3001-project-03/)
